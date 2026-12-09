@@ -19,6 +19,13 @@ knows what the accountant registered and the other way round.
 Also in HPAIF: [ai-member-template](https://github.com/HPAIF/ai-member-template) (start a new member) ·
 [messenger](https://github.com/HPAIF/messenger) (macOS app to chat with the team, MVP).
 
+Team-wide skills (not tied to one member) live in this repository under [`skills/`](skills/) and
+install as the `ai-team-skills` plugin: `/plugin install ai-team-skills@ai-team`.
+
+| Skill | What it does |
+|---|---|
+| [guide-me](skills/guide-me/SKILL.md) | walks the founder through a multi-step setup: plans the steps, asks each decision when its step arrives, does Claude-doable steps after a yes, opens pages with exact "fill / choose / click" hints. `/ai-team-skills:guide-me` or "guide me through …" |
+
 > These agents research, prepare, track and warn. They are **not** licensed professionals, and they
 > never sign, file, pay, send, publish, deploy or contact anyone for you.
 

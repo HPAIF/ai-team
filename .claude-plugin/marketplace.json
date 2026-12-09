@@ -96,6 +96,14 @@
         "repo": "HPAIF/ai-sales"
       },
       "homepage": "https://github.com/HPAIF/ai-sales"
+    },
+    {
+      "name": "ai-team-skills",
+      "description": "Team-wide skills for the founder, not tied to one member. guide-me: plans a multi-step process (an account, email, bank, device, service, filing or deployment setup), asks each decision when its step arrives, does the steps Claude can do after a yes, and opens the pages the founder must use with exact hints (fill this, choose this, click this).",
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "homepage": "https://github.com/HPAIF/ai-team"
     }
   ]
 }
