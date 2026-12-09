@@ -100,3 +100,11 @@ or separate backend. Conversations are stored locally only.
   founder's). Elsewhere a member ends with `For @<member>: …` and the founder brings that member in
   (the messenger offers a one-click "Add to this chat"). The messenger also blocks the Agent tool
   for agent runs, so hidden calls cannot happen there.
+
+## DD-15 · Team-wide skills live in the catalog repository
+- **Problem:** some skills help the founder whatever the topic (e.g. walking through a setup step
+  by step) and belong to no single member; copying them into every member repo would drift.
+- **Choice:** they live in this repository under `skills/` and are listed in the marketplace as
+  one extra plugin, `ai-team-skills` (`source: "./"`, `strict: false`: the catalog entry is its
+  manifest). Members stay one plugin per repository (DD-1); this repository stays the catalog plus
+  these shared skills. A skill moves into a member's repository once it becomes member-specific.
